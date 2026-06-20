@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raguvaran R | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Raguvaran R, an AI & ML Engineer specializing in LLMs, RAG, Machine Learning, and Deep Learning. View projects, skills, and certifications.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#hero" class="logo" id="logo">
+                <img src="logo.png" alt="RAGU CREATIONS Logo">
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li>
+                    <a href="#hero" class="active" title="Home">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        <span class="nav-text">Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#about" title="Profile">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        <span class="nav-text">Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#skills" title="Skills">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        <span class="nav-text">Skills</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#projects" title="Projects">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        <span class="nav-text">Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#experience" title="Experience">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        <span class="nav-text">Experience</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#certifications" title="Certifications">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        <span class="nav-text">Certifications</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact" title="Contact">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span class="nav-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+            <a href="Raguvaran_R_AI_Engineer_Resume.pdf" download class="nav-resume-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Resume</span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <video id="resume-video" playsinline autoplay loop muted preload="auto" class="hero-video-bg">
+            <source src="Raguvaran_R_Data_AI_Engineer_202606191400.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="container hero-container-overlay">
+            <div class="hero-glass-panel reveal">
+                <div class="hero-tag">
+                    <span class="pulse-dot"></span>
+                    Available for AI Engineering Roles
+                </div>
+                <h1 class="hero-title">Building Next-Gen <span>AI & LLM</span> Systems</h1>
+                <p class="hero-subtitle">RAG Specialist & Machine Learning Engineer</p>
+                <p class="hero-desc">
+                    Results-driven AI/ML Engineer with hands-on experience building custom LLM applications, RAG pipelines, and deep learning models. Proficient in engineering production-grade intelligence.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <button id="unmute-btn" class="btn btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                        <span>Unmute Video</span>
+                    </button>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="Raguvaran_R_AI_Engineer_Resume.pdf" download class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <div class="container">
+            <h2 class="section-title">01 // PROFILE</h2>
+            <div class="about-grid">
+                <div class="about-graphic">
+                    <div class="about-img-container">
+                        <img src="pic 2.png" alt="Raguvaran R Profile Graphic" class="about-img">
+                        <div class="scanner-line"></div>
+                        <canvas id="about-matrix-canvas"></canvas>
+                        <div class="about-graphic-overlay">
+                            <div class="about-lab-title">AI ENGINE LAB</div>
+                            <div class="about-system-status">SYSTEM STATUS: ACTIVE</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <p>
+                        Results-driven AI/ML Engineer with hands-on experience in building LLM applications, RAG pipelines, and deep learning models. Proficient in Python, TensorFlow, Scikit-learn, HuggingFace Transformers, and vector databases (FAISS, Pinecone, ElasticSearch). Demonstrated ability to develop end-to-end AI systems including fine-tuned LLM assistants, computer vision solutions for real-world inspection and classification tasks, and ML-powered web applications. 
+                    </p>
+                    <p>
+                        Seeking to leverage AI/ML expertise in a semiconductor wafer inspection and yield-engineering environment to develop precise computer vision classification pipelines and intelligent analytical helpers.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-num" data-target="4">0+</div>
+                            <div class="stat-label">Core AI Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" data-target="7">0+</div>
+                            <div class="stat-label">Industry Certifications</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <div class="container">
+            <h2 class="section-title">02 // SKILLS</h2>
+            <div class="skills-grid">
+                
+                <!-- Category 1 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        LLMs & GenAI
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            RAG Pipelines
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                            LangChain
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM8 10h8M8 6h4"/></svg>
+                            Prompt Engineering
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                            Model Fine-tuning
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                            Structured Outputs
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                            HuggingFace Transformers
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        ML & DL Frameworks
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M12 22V12"/></svg>
+                            TensorFlow
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="6" y1="12" x2="18" y2="5"/><line x1="6" y1="12" x2="18" y2="19"/></svg>
+                            Scikit-learn
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polygon points="2 17 12 22 22 17 2 17"/><polygon points="2 12 12 17 22 12 2 12"/></svg>
+                            CNNs
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                            RNNs
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            LSTM
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            Transformers
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                            Anomaly Detection
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+                            Classification & Regression
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v1a7 7 0 0 1-14 0v-1"></path><line x1="12" y1="19" x2="12" y2="22"></line></svg>
+                        NLP & Speech
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+                            Tokenization
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10s3-3 5-3 5 6 7 6 5-3 8-3M2 17s3-3 5-3 5 6 7 6 5-3 8-3"/></svg>
+                            Embeddings
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                            Whisper Speech-to-Text
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                            Text-to-Speech
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            Context-aware Conversation
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                        Vector Databases
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                            FAISS
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/></svg>
+                            Milvus
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22"/></svg>
+                            Pinecone
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            ElasticSearch
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                            Chunking
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            Retrieval & Reranking
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        Programming
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            Python
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                            SQL
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            JavaScript
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8v8a6 6 0 0 0 12 0"/><line x1="9" y1="12" x2="15" y2="12"/></svg>
+                            C++
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            HTML/CSS
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                        Computer Vision
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12z"/></svg>
+                            OpenCV
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M9 10h.01M15 10h.01M12 14v2"/></svg>
+                            Face Recognition
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="3"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+                            Real-time Object Detection
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/></svg>
+                            Raspberry Pi Integration
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 7 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        MLOps & Tools
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 15V9a4 4 0 0 0-4-4H9M6 9v7"/></svg>
+                            Git & GitHub
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="4"/><line x1="6" y1="6" x2="6" y2="18"/><line x1="12" y1="6" x2="12" y2="18"/></svg>
+                            Docker (basic)
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            Jupyter
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"/><polyline points="8 8 12 12 16 8"/></svg>
+                            VS Code
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M12 3v18M8 12h8M10 21h4"/></svg>
+                            Flask
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+                            Streamlit
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+                            NumPy
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                            Pandas
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+                            Matplotlib
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Category 8 -->
+                <div class="skill-category glass-card">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                        Cloud & Databases
+                    </h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                            AWS AI/ML
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22"/></svg>
+                            Firebase
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                            Supabase
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+                            Figma
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            Tailwind CSS
+                        </span>
+                        <span class="skill-tag">
+                            <svg class="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+                            Bootstrap
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+        <div class="container">
+            <h2 class="section-title">03 // PROJECTS</h2>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai-agent">AI & LLMs</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+                <button class="filter-btn" data-filter="ml-web">ML Web Apps</button>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card" data-category="ai-agent">
+                    <div class="project-meta">
+                        <span class="project-year">2024 - 2025</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3 class="project-title">AI Desktop Assistant with LLM & RAG Architecture</h3>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Gemma / OpenAI</span>
+                        <span>Whisper</span>
+                        <span>NLP</span>
+                    </div>
+                    <p class="project-desc">A Jarvis-like AI assistant with local context memory, dynamic vector database injection, and voice integrations.</p>
+                    <ul class="project-bullets">
+                        <li>Designed memory-based conversation state management mirroring complex system tracking workflow.</li>
+                        <li>Built custom RAG-style pipeline with structured prompt engineering and dynamic context injection.</li>
+                        <li>Integrated Google/Whisper Speech-to-Text and TTS for seamless hands-free control.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ragucreation" target="_blank" title="GitHub Repository">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/raguvaran-r-058175270/" target="_blank" title="LinkedIn Profile">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card" data-category="cv">
+                    <div class="project-meta">
+                        <span class="project-year">2024</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                    </div>
+                    <h3 class="project-title">Autonomous Water Surface Cleaning Robot</h3>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>Raspberry Pi</span>
+                        <span>Tkinter</span>
+                    </div>
+                    <p class="project-desc">An embedded computer vision robot for real-time waste detection and autonomous navigation control.</p>
+                    <ul class="project-bullets">
+                        <li>Developed a waste detection pipeline with real-time frame evaluation and sensor fusion.</li>
+                        <li>Implemented multi-threaded camera feed processing to prevent ML inference pipeline lagging.</li>
+                        <li>Created a dashboard GUI with live data visualization and telemetry override.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ragucreation" target="_blank" title="GitHub Repository">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/raguvaran-r-058175270/" target="_blank" title="LinkedIn Profile">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card" data-category="ml-web">
+                    <div class="project-meta">
+                        <span class="project-year">2024 - 2025</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3 class="project-title">Water Cleanliness Prediction ML App</h3>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>Flask</span>
+                        <span>Matplotlib</span>
+                    </div>
+                    <p class="project-desc">End-to-end machine learning web tool to classify water quality indices using physical parameters.</p>
+                    <ul class="project-bullets">
+                        <li>Engineered multi-class classification models mapping input parameters to prediction scores.</li>
+                        <li>Built an analytical Flask REST API returning clean structured payloads for visual plots.</li>
+                        <li>Optimized evaluation metrics (F1, Accuracy) to ensure high predictive fidelity.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ragucreation" target="_blank" title="GitHub Repository">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/raguvaran-r-058175270/" target="_blank" title="LinkedIn Profile">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card" data-category="cv">
+                    <div class="project-meta">
+                        <span class="project-year">2024</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3 class="project-title">Student Attendance System (Facial Rec)</h3>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>CNNs</span>
+                        <span>NumPy</span>
+                    </div>
+                    <p class="project-desc">A deep learning attendance tracker using facial embeddings and automatic database records.</p>
+                    <ul class="project-bullets">
+                        <li>Deployed CNN facial mapping model for high-precision person recognition.</li>
+                        <li>Structured direct database updates and real-time Excel spreadsheet logs.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/ragucreation" target="_blank" title="GitHub Repository">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/raguvaran-r-058175270/" target="_blank" title="LinkedIn Profile">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Internships Section -->
+    <section id="experience" class="reveal">
+        <div class="container">
+            <h2 class="section-title">04 // EXPERIENCE</h2>
+            <div class="timeline">
+                
+                <!-- Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-meta">
+                        <span class="timeline-title">Data Science Intern</span>
+                        <span class="timeline-company">GradTwin (Remote)</span>
+                        <span class="timeline-date">Oct 2024 – Feb 2025</span>
+                    </div>
+                    <ul class="timeline-desc">
+                        <li>Completed hands-on machine learning engineering training in Python.</li>
+                        <li>Worked on supervised and unsupervised modeling pipelines, data preprocessing, and evaluation benchmarks.</li>
+                    </ul>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-meta">
+                        <span class="timeline-title">UI/UX Designer</span>
+                        <span class="timeline-company">Nexes IT Solution, Chennai</span>
+                        <span class="timeline-date">Feb 2025 – Mar 2025</span>
+                    </div>
+                    <ul class="timeline-desc">
+                        <li>Designed layouts and design systems for web and mobile applications.</li>
+                        <li>Contributed to product flows to improve usability for AI-driven desktop products.</li>
+                    </ul>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-meta">
+                        <span class="timeline-title">Enterprise Data Networking Intern</span>
+                        <span class="timeline-company">BSNL – RGMTTC, Chennai</span>
+                        <span class="timeline-date">Jun 2023</span>
+                    </div>
+                    <ul class="timeline-desc">
+                        <li>Gained fundamental understanding of routing protocols, enterprise subnets, and local network setups.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="reveal">
+        <div class="container">
+            <h2 class="section-title">05 // CERTS & EDUCATION</h2>
+            <div class="cert-carousel-wrapper">
+                <div class="cert-carousel" id="cert-carousel">
+                    
+                    <div class="cert-card cert-slide-left">
+                        <div class="cert-badge-img">
+                            <img src="cert-aws-cloud.png" alt="AWS AI Practitioner Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Udacity</div>
+                            <div class="cert-title">AWS AI Practitioner Challenge</div>
+                            <div class="cert-date">April 2026</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card cert-slide-right">
+                        <div class="cert-badge-img">
+                            <img src="cert-tensorflow.png" alt="AWS Scholars Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Udacity & AWS</div>
+                            <div class="cert-title">AWS AI & ML Scholars Program</div>
+                            <div class="cert-date">2026</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card cert-slide-left">
+                        <div class="cert-badge-img">
+                            <img src="cert-ibm-data.png" alt="Vanderbilt AI Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Vanderbilt University</div>
+                            <div class="cert-title">AI Agents & Agentic Architecture</div>
+                            <div class="cert-date">Coursera</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card cert-slide-right">
+                        <div class="cert-badge-img">
+                            <img src="cert-google-ai.png" alt="Google AI Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Google</div>
+                            <div class="cert-title">Introduction to AI</div>
+                            <div class="cert-date">Coursera</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card cert-slide-left">
+                        <div class="cert-badge-img">
+                            <img src="cert-cisco-ai.png" alt="Cisco Networking AI Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Cisco Networking Academy</div>
+                            <div class="cert-title">Introduction to Modern AI</div>
+                            <div class="cert-date">Academy</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card cert-slide-right">
+                        <div class="cert-badge-img">
+                            <img src="cert-microsoft-ux.png" alt="Microsoft UX Badge" loading="lazy">
+                        </div>
+                        <div class="cert-content">
+                            <div class="cert-provider">Microsoft</div>
+                            <div class="cert-title">Fundamentals of UI/UX Design</div>
+                            <div class="cert-date">Coursera</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="education-grid">
+                <div class="glass-card edu-card">
+                    <div class="edu-header">
+                        <h3 class="edu-degree">Bachelor of Engineering (ECE)</h3>
+                        <span class="edu-year">2021 - 2025</span>
+                    </div>
+                    <div class="edu-institution">Thanthai Periyar Government Institute of Technology, Vellore</div>
+                    <div class="edu-cgpa">CGPA: 6.8 / 10</div>
+                    <p class="edu-coursework">
+                        <strong>Core Coursework:</strong> Signal Processing, Digital Electronics, Embedded Systems, Communication Networks.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <div class="container contact-section">
+            <h2 class="section-title">06 // CONTACT</h2>
+            
+            <div class="contact-hero-text">
+                <span class="contact-line contact-anim-1">Let's build something</span>
+                <span class="contact-line contact-anim-2">extraordinary <span class="contact-dot"></span></span>
+            </div>
+
+            <p class="contact-sub">
+                Open for AI Engineering roles, freelance projects, and research collaborations.
+            </p>
+
+            <div class="contact-links-row">
+                <a href="mailto:ragurajesh055@gmail.com" class="contact-link-pill contact-anim-3">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <span>ragurajesh055@gmail.com</span>
+                </a>
+                <div class="contact-link-pill contact-anim-4">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>Chennai, Tamil Nadu, India</span>
+                </div>
+            </div>
+
+            <div class="contact-social-row contact-anim-5">
+                <a href="Raguvaran_R_AI_Engineer_Resume.pdf" download class="social-btn resume-download-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Download Resume</span>
+                </a>
+                <a href="https://www.linkedin.com/in/raguvaran-r-058175270/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/ragucreation" target="_blank" class="social-btn" aria-label="GitHub">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://raguvaran055.netlify.app" target="_blank" class="social-btn" aria-label="UI/UX Portfolio">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                    <span>UI/UX Profile</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-watermark">
+            <img src="logo.png" alt="">
+        </div>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <img src="logo.png" alt="RAGU CREATIONS Logo">
+                </a>
+                <p class="footer-description">
+                    Developing cutting-edge Artificial Intelligence, Machine Learning systems, and pixel-perfect digital experiences.
+                </p>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">Profile</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-title">More</h4>
+                    <ul>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#certifications">Certifications</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul>
+                        <li><a href="Raguvaran_R_AI_Engineer_Resume.pdf" download>Download Resume</a></li>
+                        <li><a href="https://raguvaran055.netlify.app" target="_blank">UI/UX Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 Raguvaran R. Crafted with precision. All rights reserved.</p>
+            <a href="#hero" class="back-to-top" aria-label="Back to top">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
